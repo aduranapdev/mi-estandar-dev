@@ -10,7 +10,7 @@ Two-axis review of the diff between `HEAD` and a fixed point the user supplies:
 
 Both axes run as **parallel sub-agents** so they don't pollute each other's context, then this skill aggregates their findings. Start every sub-agent with a fresh context window.
 
-The issue tracker should have been provided to you. If not, tell the user to run `/setup-matt-pocock-skills`.
+> **Flexible Scope:** If the user asks to review specific file(s) or uncommitted working-tree changes (`git diff` or direct file inspection) rather than a branch diff, adapt Step 1 to review those target files/changes directly instead of blocking on a commit SHA or external issue tracker.
 
 ## Process
 

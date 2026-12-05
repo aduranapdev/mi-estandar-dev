@@ -1,11 +1,14 @@
 ---
 name: teach
-description: Teach the user a new skill or concept, within this workspace.
-disable-model-invocation: true
+description: Teach the user a new programming fundamental, skill, or concept from first principles, using analogies, retrieval practice, and optional interactive HTML lessons.
 argument-hint: "What would you like to learn about?"
 ---
 
-The user has asked you to teach them something. This is a stateful request - they intend to learn the topic over multiple sessions.
+The user wants to learn a concept or skill from first principles.
+
+> **Important Workspace Rule:**
+> - **Inside an active software/work repository:** Teach directly in the conversation (using clear analogies, diagrams, and retrieval questions) or, if visual HTML lessons are helpful, store them inside `.practice/lessons/` (git-ignored) so you **never** clutter a real codebase root with `MISSION.md`, `RESOURCES.md`, or `lessons/`.
+> - **Inside a dedicated empty study folder:** You may use the full multi-session course structure below (`MISSION.md`, `./lessons/*.html`, `./reference/*.html`, `./learning-records/*.md`) after confirming with the user.
 
 ## Teaching Workspace
 
