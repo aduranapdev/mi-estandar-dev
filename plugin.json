@@ -1,0 +1,13 @@
+{
+  "name": "mi-estandar-dev",
+  "displayName": "Mi Estándar Dev (Aprendizaje + Ingeniería)",
+  "version": "1.0.0",
+  "author": "Armando Duran",
+  "description": "Estándar personal unificado de desarrollo profesional y aprendizaje de fundamentos: 19 skills de ingeniería y mentoría junto con reglas de Piloto Automático activas globalmente.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Quiero empezar una funcionalidad nueva: aterricemos la idea y armemos un plan paso a paso",
+    "No conozco este concepto: explícamelo desde cero con teach y créame 2 ejercicios prácticos",
+    "Terminamos por hoy: revisemos el código, hagamos una retro de fundamentos y preparemos el commit"
+  ]
+}
