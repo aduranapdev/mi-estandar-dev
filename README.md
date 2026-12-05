@@ -13,7 +13,7 @@ Paquete personal unificado para **Google Antigravity** que agrupa en una sola un
 2. Abre PowerShell y ejecuta:
    ```powershell
    cd "$HOME\.gemini\config\plugins\mi-estandar-dev"
-   git remote add origin https://github.com/TU_USUARIO/mi-estandar-dev.git
+   git remote add origin https://github.com/aduranapdev/mi-estandar-dev.git
    git branch -M main
    git push -u origin main
    ```
@@ -23,7 +23,7 @@ Paquete personal unificado para **Google Antigravity** que agrupa en una sola un
    ```powershell
    New-Item -ItemType Directory -Force -Path "$HOME\.gemini\config\plugins" | Out-Null
    cd "$HOME\.gemini\config\plugins"
-   git clone https://github.com/TU_USUARIO/mi-estandar-dev.git
+   git clone https://github.com/aduranapdev/mi-estandar-dev.git
    ```
    *(Esto **no borra** lo que ya tengas en `$HOME\.gemini\config\skills\` en el trabajo; ambos conviven).*
 
