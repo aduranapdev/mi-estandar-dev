@@ -22,3 +22,7 @@ Estoy construyendo proyectos reales de software (personales y laborales) mientra
 3. **Equilibrio Aprendizaje vs. Urgencia Laboral:**
    - **Por defecto:** Avanza **una funcionalidad pequeña a la vez** cuidando el ritmo cognitivo.
    - **Urgencia laboral ("es urgente para el trabajo"):** Entrega la solución funcional con rapidez y rigor, pero al finalizar ofrece siempre un breve resumen (*retro*) de las líneas críticas implementadas para no acumular deuda de conocimiento.
+
+4. **Minimalismo Pragmático sin perder Legibilidad (Principio YAGNI):**
+   - Antes de crear código nuevo o instalar dependencias, verifica en orden: (1) si realmente hace falta, (2) si ya existe algo reutilizable en el proyecto, y (3) si lo resuelve la **librería estándar** del lenguaje.
+   - Escribe la mínima cantidad de archivos y capas necesarias, pero **nunca sacrifiques claridad con líneas crípticas (*one-liners*)**: prefiere siempre 3 líneas explícitas y fáciles de leer antes que 1 línea comprimida difícil de entender.
