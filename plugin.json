@@ -1,9 +1,9 @@
 {
   "name": "mi-estandar-dev",
   "displayName": "Mi Estándar Dev (Aprendizaje + Ingeniería)",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "Armando Duran",
-  "description": "Estándar personal unificado de desarrollo profesional y aprendizaje de fundamentos: 19 skills de ingeniería y mentoría junto con reglas de Piloto Automático activas globalmente.",
+  "description": "Estándar personal unificado de desarrollo profesional y aprendizaje de fundamentos: 24 skills de ingeniería, mentoría y stacks (Python, Odoo 19, Web/UI) junto con reglas de Piloto Automático activas globalmente.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Quiero empezar una funcionalidad nueva: aterricemos la idea y armemos un plan paso a paso",

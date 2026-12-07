@@ -2,7 +2,7 @@
 
 Este documento es tu manual de referencia unificado para **Google Antigravity**. Todo tu entorno ya corre en **Piloto Automático** gracias a tu plugin global **`mi-estandar-dev`**, que contiene:
 - **1 Regla Global (`rules/AGENTS.md`):** Activa las herramientas por ti mientras conversas en español natural y exige explicarte siempre los fundamentos.
-- **19 Skills instaladas** (5 de aprendizaje, 11 universales de ingeniería/utilidades y 3 específicas para Python).
+- **24 Skills instaladas** (5 de aprendizaje, 13 universales de ingeniería/utilidades y 6 especialistas por stack: Python, Odoo 19 y Web/UI).
 - **6 Comandos `/` nativos** del chat de Antigravity.
 - **10 Subagentes auditores** del plugin **Elephant Goldfish (`egm`)**.
 
@@ -68,7 +68,7 @@ Para evitar cualquier confusión, en Antigravity existen **3 tipos de herramient
 
 ---
 
-### B. Tus 19 Skills Empaquetadas en `mi-estandar-dev`
+### B. Tus 24 Skills Empaquetadas en `mi-estandar-dev`
 
 #### Grupo 1: Aprendizaje de Fundamentos (5 Skills — Cualquier Lenguaje)
 | # | Skill | ¿Qué hace exactamente? | Cómo pedirla de forma natural |
@@ -79,27 +79,32 @@ Para evitar cualquier confusión, en Antigravity existen **3 tipos de herramient
 | 4 | **`wait-what`** | Freno de emergencia: pausa todo y desglosa paso a paso qué acaba de cambiar y por qué. | *"¡Espera! No entendí qué hiciste en esas líneas."* |
 | 5 | **`retro`** | Cierre de estudio e ingeniería: resume qué fundamentos dominaste hoy, qué errores superaste y te hace 1 pregunta de memoria. | *"Hagamos cierre y retrospectiva de lo que aprendí hoy."* |
 
-#### Grupo 2: Ingeniería de Software Universal y Utilidades (11 Skills — Cualquier Lenguaje)
+#### Grupo 2: Ingeniería de Software Universal y Utilidades (13 Skills — Cualquier Lenguaje)
 | # | Skill | ¿Qué hace exactamente? | Cómo pedirla de forma natural |
 | :-: | :--- | :--- | :--- |
 | 6 | **`brainstorming`** | Explora alcance, requisitos mínimos (MVP) y alternativas antes de escribir código. | *"Hagamos lluvia de ideas para definir el alcance de esta app."* |
 | 7 | **`domain-modeling`** | Traduce conceptos del mundo real a entidades claras, relaciones y glosario (`GLOSSARY.md` / ADRs si aplican). | *"Modelemos qué datos y entidades tendrá el sistema."* |
 | 8 | **`writing-plans`** | Descompone una funcionalidad en pasos pequeños, ordenados y verificables uno por uno. | *"Divide esto en tareas pequeñas paso a paso."* |
 | 9 | **`tdd`** | Ciclo Rojo → Verde: acuerda qué interfaz probar, escribe una prueba que falle y luego el código mínimo que la pase. | *"Programemos esta función escribiendo primero su prueba."* |
-| 10 | **`systematic-debugging`** | Diagnostica fallos leyendo el error real, aislando la causa raíz y probando una hipótesis (prohibido adivinar). | *"Me salió este error en consola, busquemos la causa raíz."* |
-| 11 | **`doubt-driven-development`** | Somete decisiones y funciones que "ya parecen funcionar" a crítica de casos borde y supuestos ocultos. | *"Cuestionemos esta función: ¿en qué casos extremos se rompería?"* |
-| 12 | **`code-review`** | Revisa tus cambios (archivos actuales o `git diff`) en dos ejes: estándares/olores de código y cumplimiento del objetivo. | *"Haz una revisión de código completa a lo que llevamos."* |
-| 13 | **`create-readme`** | Redacta o actualiza un `README.md` claro con requisitos, instalación, uso y cómo correr pruebas. | *"Genera un README profesional para este proyecto."* |
-| 14 | **`git-workflow-and-versioning`**| Organiza ramas limpias, divide cambios en commits atómicos y redacta mensajes con *Conventional Commits*. | *"Ayúdame a guardar estos cambios en Git con un buen commit."* |
-| 15 | **`find-skills`** | Busca en el catálogo de `skills.sh` nuevas capacidades verificando popularidad y reputación antes de instalar. | *"Busca en find-skills si existe una buena skill para [tema]."* |
-| 16 | **`markitdown`** | Convierte archivos externos (PDF, Word, Excel, PowerPoint, HTML, CSV) a Markdown limpio para analizarlos en el proyecto. | *"Convierte este documento PDF/Excel a Markdown para leerlo aquí."* |
+| 10 | **`error-handling-patterns`** | Diseña validaciones, excepciones y manejo de fallos resiliente sin ocultar errores. | *"Apliquemos buen manejo de errores y validaciones aquí."* |
+| 11 | **`systematic-debugging`** | Diagnostica fallos leyendo el error real, aislando la causa raíz y probando una hipótesis (prohibido adivinar). | *"Me salió este error en consola, busquemos la causa raíz."* |
+| 12 | **`doubt-driven-development`** | Somete decisiones y funciones que "ya parecen funcionar" a crítica de casos borde y supuestos ocultos. | *"Cuestionemos esta función: ¿en qué casos extremos se rompería?"* |
+| 13 | **`verification-before-completion`** | Exige ejecutar comandos/pruebas reales y mostrar su salida antes de declarar una tarea como terminada. | *"Verifica con evidencia real que todo pasa antes de cerrar."* |
+| 14 | **`code-review`** | Revisa tus cambios (archivos actuales o `git diff`) en dos ejes: estándares/olores de código y cumplimiento del objetivo. | *"Haz una revisión de código completa a lo que llevamos."* |
+| 15 | **`create-readme`** | Redacta o actualiza un `README.md` claro con requisitos, instalación, uso y cómo correr pruebas. | *"Genera un README profesional para este proyecto."* |
+| 16 | **`git-workflow-and-versioning`**| Organiza ramas limpias, divide cambios en commits atómicos y redacta mensajes con *Conventional Commits*. | *"Ayúdame a guardar estos cambios en Git con un buen commit."* |
+| 17 | **`find-skills`** | Busca en el catálogo de `skills.sh` nuevas capacidades verificando popularidad y reputación antes de instalar. | *"Busca en find-skills si existe una buena skill para [tema]."* |
+| 18 | **`markitdown`** | Convierte archivos externos (PDF, Word, Excel, PowerPoint, HTML, CSV) a Markdown limpio para analizarlos en el proyecto. | *"Convierte este documento PDF/Excel a Markdown para leerlo aquí."* |
 
-#### Grupo 3: Especialistas en Python (3 Skills — Se usan cuando el proyecto es en Python)
+#### Grupo 3: Especialistas por Lenguaje y Stack (6 Skills — Solo se activan en su dominio)
 | # | Skill | ¿Qué hace exactamente? | Cómo pedirla de forma natural |
 | :-: | :--- | :--- | :--- |
-| 17 | **`python-project-structure`**| Organiza paquetes (`src/`, `tests/`), entornos virtuales (`.venv`), `pyproject.toml`/`requirements.txt` e imports limpios. | *"Estructura bien las carpetas y entorno de este proyecto Python."* |
-| 18 | **`python-code-style`** | Verifica convenciones idiomáticas de Python (PEP 8, nombres `snake_case`, *type hints* y *docstrings*). | *"Revisa si mi archivo cumple con PEP 8 y estilo pythonic."* |
-| 19 | **`python-anti-patterns`** | Detecta trampas clásicas de Python (argumentos mutables por defecto, `except:` vacíos, mal manejo de recursos). | *"Revisa si cometí algún antipatrón típico de Python."* |
+| 19 | **`python-project-structure`**| Organiza paquetes Python puros (`src/`, `tests/`, `.venv`, `pyproject.toml`). *(En Odoo manda `odoo-19`)*. | *"Estructura bien las carpetas y entorno de este proyecto Python."* |
+| 20 | **`python-code-style`** | Verifica convenciones idiomáticas de Python (PEP 8, nombres `snake_case`, *type hints* y *docstrings*). | *"Revisa si mi archivo cumple con PEP 8 y estilo pythonic."* |
+| 21 | **`python-anti-patterns`** | Detecta trampas clásicas de Python (argumentos mutables por defecto, `except:` vacíos, mal manejo de recursos). | *"Revisa si cometí algún antipatrón típico de Python."* |
+| 22 | **`odoo-19`** | Base maestra de Odoo 19 (18 guías: ORM, decoradores, vistas XML/XPath, reportes QWeb/QR, OWL, seguridad ACL, tests). | *"Revisemos con odoo-19 cómo implementar este modelo/vista."* |
+| 23 | **`modern-web-guidance`** | Consulta estándares modernos de HTML, CSS y JS de navegador antes de escribir código frontend. | *"Apliquemos estándares web modernos para este componente HTML/CSS."* |
+| 24 | **`impeccable`** | Dirección de diseño UI/UX, jerarquía visual, accesibilidad y pulido de interfaces web o móviles. | *"Audita y pule el diseño visual UX/UI de esta pantalla."* |
 
 ---
 

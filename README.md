@@ -2,7 +2,7 @@
 
 Paquete personal unificado para **Google Antigravity** que agrupa en una sola unidad portátil:
 - **Reglas Globales (`rules/AGENTS.md`):** Tu "Piloto Automático" activo en **todos** los proyectos sin copiar archivos `GEMINI.md` carpeta por carpeta.
-- **19 Skills Universales y de Ingeniería (`skills/`):** Copiadas como carpetas reales independientes (sin enlaces simbólicos rotos) listas para sincronizar con Git.
+- **24 Skills Universales, de Ingeniería y Especialistas por Stack (`skills/`):** Copiadas como carpetas reales independientes (sin enlaces simbólicos rotos) listas para sincronizar con Git y cargadas bajo demanda (*Progressive Disclosure*) para no acoplarse fuera de su dominio.
 
 ---
 
@@ -62,27 +62,34 @@ git pull
 
 ---
 
-## 📦 las 19 Skills Incluidas en este Estándar
+## 📦 Las 24 Skills Incluidas en este Estándar
 
-### Aprendizaje y Fundamentos
+### Aprendizaje y Fundamentos (5)
 - `teach` — Explica conceptos desde primeros principios.
 - `scaffold-exercises` — Crea mini-ejercicios prácticos con pruebas para entrenar.
 - `mentoring-juniors` — Guía socrática con pistas y preguntas.
 - `wait-what` — Freno de emergencia para desglosar línea por línea un cambio reciente.
 - `retro` — Retrospectiva al cerrar sesión para fijar los fundamentos aprendidos.
 
-### Ingeniería de Software Universal + Python
+### Ingeniería de Software Universal (13)
 - `brainstorming` — Exploración de ideas y alcance.
 - `domain-modeling` — Diseño de entidades y datos del mundo real.
 - `writing-plans` — División del trabajo en pasos pequeños y verificables.
-- `tdd` — Desarrollo guiado por pruebas (Red → Green → Refactor).
+- `tdd` — Desarrollo guiado por pruebas (Red → Green → Refactor en revisión).
+- `error-handling-patterns` — Patrones resilientes de manejo de errores, excepciones y validaciones.
 - `systematic-debugging` — Diagnóstico metódico de errores sin adivinar.
 - `doubt-driven-development` — Cuestionamiento crítico de suposiciones y casos borde.
-- `code-review` — Revisión integral de calidad de código.
+- `verification-before-completion` — Evidencia real (comandos/pruebas ejecutadas) antes de dar algo por terminado.
+- `code-review` — Revisión integral de calidad de código (Estándares + Spec).
 - `create-readme` — Generación de documentación profesional `README.md`.
 - `git-workflow-and-versioning` — Ramas limpias y Conventional Commits.
 - `find-skills` — Búsqueda e instalación de nuevas skills desde skills.sh.
 - `markitdown` — Conversión de documentos (PDF, Word, Excel, HTML) a Markdown.
-- `python-project-structure` — Arquitectura limpia de proyectos Python.
+
+### Especialistas por Lenguaje y Stack (6 — Solo se activan en su dominio)
+- `python-project-structure` — Arquitectura limpia de proyectos Python puros.
 - `python-code-style` — Estándares PEP 8 y código idiomático.
 - `python-anti-patterns` — Detección de malas prácticas frecuentes en Python.
+- `odoo-19` — Base de conocimiento completa de Odoo 19 (18 guías: ORM, XML/XPath, QWeb/QR, OWL, Seguridad, Testing).
+- `modern-web-guidance` — Buenas prácticas modernas de plataforma Web (HTML/CSS/JS cliente).
+- `impeccable` — Dirección de diseño UI/UX, auditoría visual y pulido de interfaces frontend.
