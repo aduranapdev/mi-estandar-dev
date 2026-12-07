@@ -2,7 +2,7 @@
 
 Este documento es tu manual de referencia unificado para **Google Antigravity**. Todo tu entorno ya corre en **Piloto Automático** gracias a tu plugin global **`mi-estandar-dev`**, que contiene:
 - **1 Regla Global (`rules/AGENTS.md`):** Activa las herramientas por ti mientras conversas en español natural y exige explicarte siempre los fundamentos.
-- **24 Skills instaladas** (5 de aprendizaje, 13 universales de ingeniería/utilidades y 6 especialistas por stack: Python, Odoo 19 y Web/UI).
+- **25 Skills instaladas** (6 de aprendizaje/comentarios educativos, 13 universales de ingeniería/utilidades y 6 especialistas por stack: Python, Odoo 19 y Web/UI).
 - **6 Comandos `/` nativos** del chat de Antigravity.
 - **10 Subagentes auditores** del plugin **Elephant Goldfish (`egm`)**.
 
@@ -68,16 +68,17 @@ Para evitar cualquier confusión, en Antigravity existen **3 tipos de herramient
 
 ---
 
-### B. Tus 24 Skills Empaquetadas en `mi-estandar-dev`
+### B. Tus 25 Skills Empaquetadas en `mi-estandar-dev`
 
-#### Grupo 1: Aprendizaje de Fundamentos (5 Skills — Cualquier Lenguaje)
+#### Grupo 1: Aprendizaje de Fundamentos y Código Auto-Explicativo (6 Skills — Cualquier Lenguaje)
 | # | Skill | ¿Qué hace exactamente? | Cómo pedirla de forma natural |
 | :-: | :--- | :--- | :--- |
 | 1 | **`teach`** | Explica un fundamento desde primeros principios con analogías claras (sin ensuciar la raíz de tu proyecto). | *"No sé qué es [concepto], enséñamelo desde cero."* |
 | 2 | **`scaffold-exercises`** | Crea de 1 a 3 mini-retos aislados en `.practice/` con huecos `TODO` y pruebas automáticas en tu lenguaje actual. | *"Créame 2 ejercicios cortos para practicar este tema."* |
 | 3 | **`mentoring-juniors`** | Modo tutor socrático: te guía mediante pistas y preguntas para que tú deduzcas la lógica. | *"Guíame con pistas para resolver esta función sin darme el código."* |
 | 4 | **`wait-what`** | Freno de emergencia: pausa todo y desglosa paso a paso qué acaba de cambiar y por qué. | *"¡Espera! No entendí qué hiciste en esas líneas."* |
-| 5 | **`retro`** | Cierre de estudio e ingeniería: resume qué fundamentos dominaste hoy, qué errores superaste y te hace 1 pregunta de memoria. | *"Hagamos cierre y retrospectiva de lo que aprendí hoy."* |
+| 5 | **`add-educational-comments`** | Comenta archivos y bloques en español explicando el porqué de negocio/técnico para entender el código desde cero (o desglose exhaustivo en `.practice/`). | *"Comenta este archivo para entenderlo desde cero."* |
+| 6 | **`retro`** | Cierre de estudio e ingeniería: resume qué fundamentos dominaste hoy, qué errores superaste y te hace 1 pregunta de memoria. | *"Hagamos cierre y retrospectiva de lo que aprendí hoy."* |
 
 #### Grupo 2: Ingeniería de Software Universal y Utilidades (13 Skills — Cualquier Lenguaje)
 | # | Skill | ¿Qué hace exactamente? | Cómo pedirla de forma natural |

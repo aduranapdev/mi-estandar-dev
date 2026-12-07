@@ -2,7 +2,7 @@
 
 Paquete personal unificado para **Google Antigravity** que agrupa en una sola unidad portátil:
 - **Reglas Globales (`rules/AGENTS.md`):** Tu "Piloto Automático" activo en **todos** los proyectos sin copiar archivos `GEMINI.md` carpeta por carpeta.
-- **24 Skills Universales, de Ingeniería y Especialistas por Stack (`skills/`):** Copiadas como carpetas reales independientes (sin enlaces simbólicos rotos) listas para sincronizar con Git y cargadas bajo demanda (*Progressive Disclosure*) para no acoplarse fuera de su dominio.
+- **25 Skills Universales, de Ingeniería y Especialistas por Stack (`skills/`):** Copiadas como carpetas reales independientes (sin enlaces simbólicos rotos) listas para sincronizar con Git y cargadas bajo demanda (*Progressive Disclosure*) para no acoplarse fuera de su dominio.
 
 ---
 
@@ -62,13 +62,14 @@ git pull
 
 ---
 
-## 📦 Las 24 Skills Incluidas en este Estándar
+## 📦 Las 25 Skills Incluidas en este Estándar
 
-### Aprendizaje y Fundamentos (5)
+### Aprendizaje y Fundamentos (6)
 - `teach` — Explica conceptos desde primeros principios.
 - `scaffold-exercises` — Crea mini-ejercicios prácticos con pruebas para entrenar.
 - `mentoring-juniors` — Guía socrática con pistas y preguntas.
 - `wait-what` — Freno de emergencia para desglosar línea por línea un cambio reciente.
+- `add-educational-comments` — Documenta archivos y bloques con comentarios educativos en español explicando el porqué de negocio y técnico para leer desde cero.
 - `retro` — Retrospectiva al cerrar sesión para fijar los fundamentos aprendidos.
 
 ### Ingeniería de Software Universal (13)
