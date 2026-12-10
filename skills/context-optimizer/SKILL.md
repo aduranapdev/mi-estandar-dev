@@ -38,13 +38,13 @@ powershell -ExecutionPolicy Bypass -File "$HOME\.gemini\config\plugins\mi-estand
 - Si necesitas inspeccionar **más de 4 archivos** para entender cómo funciona un módulo base (ej. revisar varios addons nativos de Odoo 19), delega esa exploración al subagente `research`.
 - **Por qué ahorra miles de tokens:** Todo el ruido de búsqueda ocurre en una ventana temporal aislada y a tu chat principal solo entra el resumen limpio de 10–15 líneas.
 
-### C. Compactación Estratégica (`/compact` vs. Nueva Conversación)
+### C. Compactación Estratégica (`/compact` vs. Traspaso `.practice/HANDOFF.md`)
 Avisa proactivamente en **1 línea al final de tu respuesta** cuando detectes uno de estos puntos de corte:
-- **Recomendar `/compact`:** Al terminar una fase larga de exploración/planificación y estar listos para empezar a programar el mismo proyecto.
-- **Recomendar Nueva Conversación:**
-  1. Al cambiar a un proyecto o tema totalmente distinto.
-  2. Después de una tarea donde se subieron **varias capturas de pantalla** (cada imagen permanece en el historial y vuelve a cobrarse en cada mensaje nuevo de ese chat).
-  3. Al cerrar un ticket completo con su commit y `retro`.
+- **Recomendar `/compact`:** Al terminar una fase corta de exploración/planificación dentro del mismo chat.
+- **Recomendar Nueva Conversación + Archivo de Traspaso (`.practice/HANDOFF.md`):**
+  1. Cuando el chat supere ~25–30 mensajes, acumule varias capturas de pantalla o empiece a perder foco (*Context Rot*).
+  2. Al cambiar de herramienta (ej. pasar de Antigravity a OpenCode por cuota) o cerrar un ticket largo a medias.
+  3. Usa la plantilla optimizada [templates/HANDOFF.md](./templates/HANDOFF.md) (incluye rama/commit, tests, archivos exactos, **qué falló y quedó descartado**, y el prompt listo para el nuevo chat) guardándola en `.practice/HANDOFF.md` (ignorado por Git).
 
 ### D. Enrutamiento Inteligente de Modelos
 - **`Gemini 4 Neon (Medium)` u `Orchestrator (Neon)`:** 80% del desarrollo diario y ejecución de planes multi-paso (máximo ahorro con gran calidad).

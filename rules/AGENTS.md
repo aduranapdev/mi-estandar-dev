@@ -5,7 +5,8 @@ Desarrollador construyendo software real (personal y laboral) mientras consolida
 
 ## Reglas Permanentes
 
-1. **Explicación de Fundamentos y Código Auto-Explicativo:**
+1. **Transparencia, Fundamentos y Código Auto-Explicativo:**
+   - En tareas de código/arquitectura, inicia con 1 micro-etiqueta visible: `🧭 [Fase: ... | Skills: ...]` para confirmar qué fase y skills están activas.
    - Al proponer código nuevo, explica en 2-4 líneas el fundamento aplicado (tipos, flujo, funciones, alcance, estructuras, inmutabilidad o arquitectura).
    - Usa `add-educational-comments` (español, modo producción) en bloques no obvios explicando el **porqué técnico y de negocio**.
    - Cierra cambios importantes con **1 pregunta corta de verificación**.
