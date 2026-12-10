@@ -1,0 +1,16 @@
+{
+  "junior-safety-guard": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./hooks/safety-guard.js",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,13 +1,13 @@
 {
   "name": "mi-estandar-dev",
-  "displayName": "Mi Estándar Dev (Aprendizaje + Ingeniería)",
+  "displayName": "Mi Estándar Dev (Aprendizaje + Ingeniería + UI/Odoo 19)",
   "version": "1.2.0",
   "author": "Armando Duran",
-  "description": "Estándar personal unificado de desarrollo orgánico commit a commit y aprendizaje de fundamentos: 25 skills de ingeniería, comentarios educativos, mentoría y stacks (Python, Odoo 19, Web/UI) con reglas de Piloto Automático.",
+  "description": "Estándar personal unificado de desarrollo profesional y aprendizaje de fundamentos: 28 skills (aprendizaje, ingeniería, entornos Docker, seguridad, UI/UX Impeccable + Modern Web y Odoo 19), reglas globales y guardrail de seguridad.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "Definamos una brújula ligera para esta funcionalidad y avancemos commit a commit",
-    "No conozco este concepto: explícamelo desde cero con teach y créame 2 ejercicios prácticos",
-    "Documenta este archivo con add-educational-comments y preparemos el commit en español"
+    "Acabo de abrir este repositorio: hazme un mapa de bienvenida con codebase-onboarding",
+    "Quiero desarrollar una funcionalidad nueva paso a paso: lógica primero y luego interfaz moderna",
+    "Terminamos por hoy: verifiquemos con evidencia, revisemos seguridad/calidad y hagamos retro"
   ]
 }

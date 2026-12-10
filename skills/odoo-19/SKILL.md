@@ -53,10 +53,12 @@ Master index for all Odoo 19 development guides. Read the appropriate guide from
 | Translation    | `references/odoo-19-translation-guide.md` | Adding translations, localization, i18n                 |
 | Views & XML    | `references/odoo-19-view-guide.md`        | Writing XML views, actions, menus, QWeb templates       |
 
-## Coding Conventions
+## Coding Conventions & Frontend Bridge
 
-Before writing code, run the `odoo-workflow` skill if it is installed (trace the real
-source, Context Brief with `file:line`, definition of done); install it alongside this pack.
+- **Discovery first:** When entering an unfamiliar Odoo repository or addon, apply `codebase-onboarding` and trace existing Odoo 19 reference addons before writing custom code.
+- **UI/UX Excellence Bridge (`impeccable` + `modern-web-guidance` in Odoo 19):**
+  - **Backend ERP / OWL 2 (`web.assets_backend`):** Pair `references/odoo-19-owl-guide.md` and `references/odoo-19-view-guide.md` with `impeccable` (in **`Operate`** mode: crisp visual hierarchy, scannable KPIs, helpful empty states, semantic status badges). Preserve native XML `xpath` inheritance and Bootstrap 5 / Odoo SCSS variables; namespace all custom CSS classes under `.o_<module>_*` so other Odoo screens are never affected. Never inject conflicting external frameworks (like standalone Tailwind/React) into Odoo backend views.
+  - **Portal / Website / Public Showcases (`web.assets_frontend`):** Pair `references/odoo-19-controller-guide.md` and QWeb templates with `impeccable` (**`Persuade`** or **`Operate`** mode) and `modern-web-guidance` (modern CSS variables, Grid, Container Queries, accessible interactions, responsive layouts) to deliver modern, high-impact visual frontends backed by Odoo 19 business logic.
 
 Read `references/api-highlights.md` before writing code and apply its Quick review
 checks: the ❌ items are what not to use in Odoo 19.
