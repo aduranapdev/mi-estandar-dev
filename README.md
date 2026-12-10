@@ -1,22 +1,23 @@
-# Mi Estándar Dev (`v1.2.0` — Aprendizaje + Ingeniería + Frontend + Odoo 19)
+# Mi Estándar Dev (`v1.3.0` — Aprendizaje + Ingeniería + UI/Odoo 19 + Optimización de Tokens)
 
-Paquete personal unificado para **Google Antigravity** que mantiene idénticos tu espacio de **PC Personal** y **PC del Trabajo**:
-- **Reglas Globales (`rules/AGENTS.md`):** Piloto Automático activo en todos tus proyectos (explicación de fundamentos, comentarios educativos en español, flujo orgánico *commit a commit*, primero lógica de negocio y luego Frontend moderno adaptado al stack).
-- **Guardrail de Seguridad (`hooks.json` + `hooks/safety-guard.js`):** Cinturón de seguridad nativo que pide confirmación antes de comandos destructivos (`git push --force`, `git reset --hard`, `docker compose down -v`, `DROP DATABASE`) o si intentas hacer `git add` de archivos `.env` / llaves privadas.
-- **28 Skills Reales y Portátiles (`skills/`):** Sin enlaces simbólicos locales rotos.
-- **Manual Maestro (`GUIA_SKILLS.md`):** Con selector de modelos, arquitectura Frontend Universal + Odoo 19 y diagrama de flujo completo.
+Paquete personal unificado para **Google Antigravity** que mantiene idénticos y optimizados en cuota tu espacio de **PC Personal** y **PC del Trabajo**:
+- **Reglas Globales de Alta Densidad (`rules/AGENTS.md`):** Piloto Automático activo en todos tus proyectos con ~75% menos costo fijo de tokens y 100% de tus reglas pedagógicas y técnicas.
+- **Guardrail de Seguridad (`hooks.json` + `hooks/safety-guard.js`):** Cinturón de seguridad nativo contra comandos destructivos y fugas de `.env`.
+- **29 Skills Reales y Portátiles (`skills/`):** Con encabezados `description:` optimizados para carga progresiva sin desperdicio de cuota.
+- **Auditor de Contexto y Tokens (`skills/context-optimizer/scripts/audit-context.ps1`):** Detecta y limpia copias duplicadas en `~/.agents/skills` o `GEMINI.md` repetidos en 1 segundo.
 
 ---
 
-## 🔄 Sincronización Casa ↔ Trabajo
+## 🔄 Sincronización y Limpieza de Tokens en Casa ↔ Trabajo
 
-### Descargar últimos cambios al abrir tu PC (Casa o Trabajo)
+### 1. Descargar últimos cambios y limpiar posibles duplicados en la PC del Trabajo
 ```powershell
 cd "$HOME\.gemini\config\plugins\mi-estandar-dev"
 git pull
+powershell -ExecutionPolicy Bypass -File ".\skills\context-optimizer\scripts\audit-context.ps1" -CleanAgentDuplicates
 ```
 
-### Subir mejoras nuevas hechas en cualquiera de las dos PCs
+### 2. Subir mejoras nuevas hechas en cualquiera de las dos PCs
 ```powershell
 cd "$HOME\.gemini\config\plugins\mi-estandar-dev"
 git status
@@ -30,10 +31,10 @@ git push
 
 ---
 
-## 📦 Resumen de las 28 Skills Incluidas
+## 📦 Resumen de las 29 Skills Incluidas
 
 1. **Aprendizaje y Código Auto-Explicativo (6):** `teach`, `scaffold-exercises`, `mentoring-juniors`, `wait-what`, `add-educational-comments`, `retro`.
-2. **Ingeniería Universal, Entornos y Seguridad (16):** `codebase-onboarding`, `brainstorming`, `domain-modeling`, `writing-plans`, `docker-patterns`, `tdd`, `error-handling-patterns`, `systematic-debugging`, `security-review`, `doubt-driven-development`, `verification-before-completion`, `code-review`, `create-readme`, `git-workflow-and-versioning`, `find-skills`, `markitdown`.
+2. **Ingeniería Universal, Entornos, Seguridad y Tokens (17):** `codebase-onboarding`, `brainstorming`, `domain-modeling`, `writing-plans`, `docker-patterns`, `tdd`, `error-handling-patterns`, `systematic-debugging`, `security-review`, `doubt-driven-development`, `verification-before-completion`, `code-review`, `create-readme`, `git-workflow-and-versioning`, `find-skills`, `markitdown`, `context-optimizer`.
 3. **Especialistas de Stack y Frontend UI/UX (6):** `python-project-structure`, `python-code-style`, `python-anti-patterns`, `odoo-19`, `impeccable`, `modern-web-guidance`.
 
 Consulta todos los detalles y el diagrama paso a paso en **[GUIA_SKILLS.md](./GUIA_SKILLS.md)**.

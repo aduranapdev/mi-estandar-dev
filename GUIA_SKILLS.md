@@ -1,9 +1,9 @@
 # Guía Maestra: Modelos, Comandos, Skills, Frontend y Flujo de Desarrollo
 
-Este documento es tu manual de referencia unificado para **Google Antigravity** (sincronizado entre tu PC Personal y tu PC del Trabajo). Todo tu entorno corre en **Piloto Automático** gracias a tu plugin global **`mi-estandar-dev`** (`v1.2.0`), que contiene:
-- **1 Regla Global (`rules/AGENTS.md`):** Activa las herramientas por ti mientras hablas en español natural, te explica siempre los fundamentos y redacta commits en español.
+Este documento es tu manual de referencia unificado para **Google Antigravity** (sincronizado entre tu PC Personal y tu PC del Trabajo). Todo tu entorno corre en **Piloto Automático** gracias a tu plugin global **`mi-estandar-dev`** (`v1.3.0`), que contiene:
+- **1 Regla Global de Alta Densidad (`rules/AGENTS.md`):** Activa las herramientas por ti mientras hablas en español natural, te explica siempre los fundamentos y cuida tu cuota de tokens.
 - **1 Cinturón de Seguridad Automático (`hooks.json`):** Te pide confirmación antes de ejecutar comandos destructivos (`git reset --hard`, `git push --force`, `docker compose down -v`) o si intentas subir un archivo `.env` con secretos a Git.
-- **28 Skills instaladas** (6 de aprendizaje, 16 universales de ingeniería/entornos/seguridad y 6 especialistas por stack: Python, Odoo 19 y Frontend Moderno).
+- **29 Skills instaladas y optimizadas en tokens** (6 de aprendizaje, 17 universales de ingeniería/entornos/seguridad/contexto y 6 especialistas por stack: Python, Odoo 19 y Frontend Moderno).
 - **6 Comandos `/` nativos** del chat de Antigravity.
 - **10 Subagentes auditores** del plugin **Elephant Goldfish (`egm`)**.
 
@@ -51,7 +51,7 @@ flowchart LR
 
 ---
 
-## 2. Catálogo Completo de tus 28 Skills en `mi-estandar-dev`
+## 2. Catálogo Completo de tus 29 Skills en `mi-estandar-dev`
 
 ### Grupo 1: Aprendizaje de Fundamentos y Código Auto-Explicativo (6 Skills — Cualquier Lenguaje)
 | # | Skill | ¿En qué te ayuda como Junior? | Cómo pedirla de forma natural |
@@ -63,7 +63,7 @@ flowchart LR
 | 5 | **`add-educational-comments`** | Añade comentarios limpios en español explicando el *porqué técnico y de negocio* de los bloques clave. | *"Comenta este archivo en español para entender el porqué de cada parte."* |
 | 6 | **`retro`** | Cierre de sesión: resume los fundamentos que aprendiste hoy, los errores superados y te hace 1 pregunta de memoria. | *"Hagamos cierre y retrospectiva de lo aprendido hoy."* |
 
-### Grupo 2: Ingeniería Universal, Entornos y Seguridad (16 Skills — Cualquier Lenguaje)
+### Grupo 2: Ingeniería Universal, Entornos, Seguridad y Ahorro de Tokens (17 Skills — Cualquier Lenguaje)
 | # | Skill | ¿En qué te ayuda exactamente? | Cómo pedirla de forma natural |
 | :-: | :--- | :--- | :--- |
 | 7 | **`codebase-onboarding`** | **(Nueva - ECC)** Escanea un repositorio o módulo ajeno del trabajo y te arma un Mapa de Bienvenida en 2 minutos. | *"Acabo de abrir este proyecto, hazme un mapa para entender cómo funciona."* |
@@ -82,16 +82,17 @@ flowchart LR
 | 20 | **`git-workflow-and-versioning`**| Higiene pre-commit (`git status`/`git diff`), commits atómicos y *Conventional Commits* en español. | *"Revisemos el diff y hagamos un commit limpio en español."* |
 | 21 | **`find-skills`** | Busca skills en `skills.sh` verificando descargas, reputación y que no dupliquen lo que ya tienes. | *"Busca con find-skills si hay algo confiable para [tema]."* |
 | 22 | **`markitdown`** | Convierte PDFs, Word, Excel o requerimientos de clientes a Markdown limpio para trabajarlos con el agente. | *"Convierte este requerimiento en PDF/Excel a Markdown."* |
+| 23 | **`context-optimizer`** | **(Nueva - Optimización)** Audita duplicados de skills/reglas en Casa o Trabajo, aplica lectura quirúrgica de código, delega búsquedas grandes a `research` y avisa cuándo usar `/compact` o abrir chat nuevo. | *"Audita el gasto de tokens y duplicados de esta PC."* |
 
 ### Grupo 3: Especialistas por Stack y Frontend Moderno (6 Skills — Activación Inteligente por Dominio)
 | # | Skill | Dominio | ¿En qué te ayuda exactamente? |
 | :-: | :--- | :--- | :--- |
-| 23 | **`python-project-structure`**| Python Puro / APIs | Estructura limpia `src/`, `tests/`, `.venv` y `pyproject.toml`. *(En Odoo cede el mando a `odoo-19`)*. |
-| 24 | **`python-code-style`** | Todo Python | Cumplimiento de PEP 8, nombres claros `snake_case`, *type hints* y *docstrings*. |
-| 25 | **`python-anti-patterns`** | Todo Python | Evita trampas clásicas de Python (mutables por defecto `def f(x=[])`, fugas de recursos, imports circulares). |
-| 26 | **`odoo-19`** | **Odoo 19** | 18 guías oficiales de Odoo 19: ORM, `models.Constraint`, decoradores, vistas XML/XPath, OWL 2, QWeb, ACL/ir.rule y tests. |
-| 27 | **`impeccable`** | **Frontend / UI-UX (Todos los proyectos)** | Director de Diseño Visual: define el modo (`Operate` vs `Persuade`), jerarquía, tipografía, color, estados vacíos, micro-animaciones y pulido (`shape`, `critique`, `polish`). |
-| 28 | **`modern-web-guidance`** | **Frontend Web (Todos los proyectos)** | Ingeniero de Plataforma Web: aplica las APIs modernas de HTML, CSS (Variables, Grid, Container Queries, Dark Mode) y JS accesible sin parches obsoletos. |
+| 24 | **`python-project-structure`**| Python Puro / APIs | Estructura limpia `src/`, `tests/`, `.venv` y `pyproject.toml`. *(En Odoo cede el mando a `odoo-19`)*. |
+| 25 | **`python-code-style`** | Todo Python | Cumplimiento de PEP 8, nombres claros `snake_case`, *type hints* y *docstrings*. |
+| 26 | **`python-anti-patterns`** | Todo Python | Evita trampas clásicas de Python (mutables por defecto `def f(x=[])`, fugas de recursos, imports circulares). |
+| 27 | **`odoo-19`** | **Odoo 19** | 18 guías oficiales de Odoo 19: ORM, `models.Constraint`, decoradores, vistas XML/XPath, OWL 2, QWeb, ACL/ir.rule y tests. |
+| 28 | **`impeccable`** | **Frontend / UI-UX (Todos los proyectos)** | Director de Diseño Visual: define el modo (`Operate` vs `Persuade`), jerarquía, tipografía, color, estados vacíos, micro-animaciones y pulido (`shape`, `critique`, `polish`). |
+| 29 | **`modern-web-guidance`** | **Frontend Web (Todos los proyectos)** | Ingeniero de Plataforma Web: aplica las APIs modernas de HTML, CSS (Variables, Grid, Container Queries, Dark Mode) y JS accesible sin parches obsoletos. |
 
 ---
 

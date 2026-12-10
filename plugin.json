@@ -1,13 +1,13 @@
 {
   "name": "mi-estandar-dev",
   "displayName": "Mi Estándar Dev (Aprendizaje + Ingeniería + UI/Odoo 19)",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "author": "Armando Duran",
-  "description": "Estándar personal unificado de desarrollo profesional y aprendizaje de fundamentos: 28 skills (aprendizaje, ingeniería, entornos Docker, seguridad, UI/UX Impeccable + Modern Web y Odoo 19), reglas globales y guardrail de seguridad.",
+  "description": "Estándar personal unificado optimizado en tokens: 29 skills (aprendizaje, ingeniería, Docker, seguridad, optimización de contexto, UI/UX Impeccable + Modern Web y Odoo 19), reglas globales de alta densidad y guardrail de seguridad.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Acabo de abrir este repositorio: hazme un mapa de bienvenida con codebase-onboarding",
-    "Quiero desarrollar una funcionalidad nueva paso a paso: lógica primero y luego interfaz moderna",
+    "Audita el gasto de tokens y duplicados de esta PC con context-optimizer",
     "Terminamos por hoy: verifiquemos con evidencia, revisemos seguridad/calidad y hagamos retro"
   ]
 }
