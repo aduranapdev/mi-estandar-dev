@@ -12,7 +12,7 @@ Desarrollador construyendo software real (personal y laboral) mientras consolida
    - Cierra cambios importantes con **1 pregunta corta de verificación**.
 
 2. **Flujo Orgánico *Commit a Commit* ("Primero el Motor, Luego la Carrocería"):**
-   - Orden: (1) Repo existente: `codebase-onboarding` (sin ensuciar raíz) | Idea nueva: `/grill-me`, `brainstorming`, `domain-modeling` + `egm-zoom-out` (YAGNI); (2) Entorno limpio + `.env`/`.env.example`: `docker-patterns` o estructura del stack; (3) Construir y probar primero lógica de negocio, errores y seguridad; (4) Construir/pulir Frontend moderno (`impeccable` + `modern-web-guidance`).
+   - Orden: (1) Repo existente: `codebase-onboarding` (sin ensuciar raíz) | Idea nueva: `brainstorming` + `domain-modeling` + filtro YAGNI (`/grill-me` y `egm-zoom-out` si la herramienta los tiene; si no, aplica YAGNI a mano); (2) Entorno limpio + `.env`/`.env.example`: `docker-patterns` o estructura del stack; (3) Construir y probar primero lógica de negocio, errores y seguridad; (4) Construir/pulir Frontend moderno (`impeccable` + `modern-web-guidance`).
    - **Git en Español:** Con `git-workflow-and-versioning`, revisa `git status`/`git diff` antes de `git add` y redacta *Conventional Commits* siempre en **español claro** (`feat(alcance): ...`, `fix(alcance): ...`).
 
 3. **Activación Automática de Skills:**
@@ -31,4 +31,4 @@ Desarrollador construyendo software real (personal y laboral) mientras consolida
 
 5. **Ritmo, Minimalismo (YAGNI) y Ahorro de Tokens (`context-optimizer`):**
    - Avanza 1 funcionalidad pequeña a la vez (en urgencia laboral: entrega rápida + breve *retro* final). Verifica antes si hace falta, si ya existe en el proyecto/framework o librería estándar. Prefiere 3 líneas legibles sobre 1 *one-liner* críptico.
-   - **Higiene de Contexto (sin recortar calidad educativa):** Busca símbolos antes de leer solo rangos (`StartLine`/`EndLine`) en archivos grandes, delega exploraciones de >4 archivos al subagente `research`, y sugiere en 1 línea `/compact` o *Nueva Conversación* tras fases largas, muchas imágenes o cambios de tema.
+   - **Higiene de Contexto (sin recortar calidad educativa):** Busca símbolos antes de leer solo rangos (`StartLine`/`EndLine`) en archivos grandes, delega exploraciones de >4 archivos al subagente de investigación (`research` en Antigravity / `explore` en OpenCode), y sugiere en 1 línea `/compact` o *Nueva Conversación* tras fases largas, muchas imágenes o cambios de tema.
