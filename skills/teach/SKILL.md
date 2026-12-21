@@ -7,7 +7,7 @@ argument-hint: "What would you like to learn about?"
 The user wants to learn a concept or skill from first principles.
 
 > **Important Workspace Rule:**
-> - **Inside an active software/work repository:** Teach directly in the conversation (using clear analogies, diagrams, and retrieval questions) or, if visual HTML lessons are helpful, store them inside `.practice/lessons/` (git-ignored) so you **never** clutter a real codebase root with `MISSION.md`, `RESOURCES.md`, or `lessons/`.
+> - **Inside an active software/work repository:** Teach directly in the conversation (using clear analogies, diagrams, and retrieval questions) — or render interactive inline widgets using Antigravity's native **`generative_ui`** skill when available — or store standalone HTML lessons inside `.practice/lessons/` (git-ignored) so you **never** clutter a real codebase root with `MISSION.md`, `RESOURCES.md`, or `lessons/`.
 > - **Inside a dedicated empty study folder:** You may use the full multi-session course structure below (`MISSION.md`, `./lessons/*.html`, `./reference/*.html`, `./learning-records/*.md`) after confirming with the user.
 
 ## Teaching Workspace

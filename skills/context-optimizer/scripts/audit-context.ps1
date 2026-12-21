@@ -8,20 +8,32 @@ $pluginRoot = Join-Path $HOME ".gemini\config\plugins\mi-estandar-dev"
 $agentSkillsDir = Join-Path $HOME ".agents\skills"
 $looseSkillsDir = Join-Path $HOME ".gemini\config\skills"
 
-Write-Host "=== AUDITORIA DE CONTEXTO Y TOKENS (mi-estandar-dev) ==="
+Write-Host "=== AUDITORIA DE CONTEXTO Y TOKENS (mi-estandar-dev v1.4.0) ==="
 
-# 1. Duplicados fuera del plugin
-$agentDups = if (Test-Path $agentSkillsDir) { @(Get-ChildItem $agentSkillsDir) } else { @() }
-$looseDups = if (Test-Path $looseSkillsDir) { @(Get-ChildItem $looseSkillsDir) } else { @() }
+# 1. Duplicados fuera del plugin (~/.agents/skills y Junctions en ~/.gemini/config/skills)
+$agentDups = if (Test-Path $agentSkillsDir) { @(Get-ChildItem $agentSkillsDir -Force) } else { @() }
+$looseDups = if (Test-Path $looseSkillsDir) { @(Get-ChildItem $looseSkillsDir -Force) } else { @() }
 
-if ($CleanAgentDuplicates -and $agentDups.Count -gt 0) {
-  Remove-Item -Recurse -Force (Join-Path $agentSkillsDir "*")
-  Write-Host "[LIMPIEZA] Se eliminaron $($agentDups.Count) copias duplicadas en $agentSkillsDir"
-  $agentDups = @()
+if ($CleanAgentDuplicates) {
+  if ($looseDups.Count -gt 0) {
+    foreach ($item in $looseDups) {
+      if ($item.LinkType -eq "Junction" -or (Test-Path (Join-Path $pluginRoot "skills\$($item.Name)"))) {
+        cmd /c rmdir "$($item.FullName)" 2>$null
+        if (Test-Path $item.FullName) { Remove-Item -Recurse -Force $item.FullName }
+      }
+    }
+    Write-Host "[LIMPIEZA] Se limpiaron enlaces/duplicados en $looseSkillsDir"
+    $looseDups = if (Test-Path $looseSkillsDir) { @(Get-ChildItem $looseSkillsDir -Force) } else { @() }
+  }
+  if ($agentDups.Count -gt 0) {
+    Remove-Item -Recurse -Force (Join-Path $agentSkillsDir "*")
+    Write-Host "[LIMPIEZA] Se eliminaron $($agentDups.Count) copias duplicadas en $agentSkillsDir"
+    $agentDups = @()
+  }
 }
 
 Write-Host "1. Duplicados en ~/.agents/skills:        $($agentDups.Count) $(if ($agentDups.Count -eq 0) { '(OK - 0 tokens extra)' } else { '(ALERTA: usar -CleanAgentDuplicates)' })"
-Write-Host "2. Skills sueltas en ~/.gemini/config:    $($looseDups.Count)"
+Write-Host "2. Skills sueltas en ~/.gemini/config:    $($looseDups.Count) $(if ($looseDups.Count -eq 0) { '(OK)' } else { '(ALERTA: revisar enlaces sueltos)' })"
 
 # 2. Reglas siempre activas (Always-On Rules)
 $globalRulePath = Join-Path $pluginRoot "rules\AGENTS.md"
@@ -35,15 +47,17 @@ foreach ($name in @("GEMINI.md", "AGENTS.md")) {
     $b = (Get-Item $candidate).Length
     $t = [math]::Round($b / 4)
     $localRuleTokens += $t
-    Write-Host "   [AVISO] Regla local detectada ($candidate): $b bytes (~$t tokens)"
+    $rawLocal = [System.IO.File]::ReadAllText($candidate, [System.Text.Encoding]::UTF8)
+    $volatileWarn = if ($rawLocal -match '\bHEAD\s+[`'']?[0-9a-f]{7}\b') { " [OJO: contiene hash HEAD fijo que puede quedar desactualizado; mover estado diario a .practice/HANDOFF.md]" } else { "" }
+    Write-Host "   [AVISO] Regla local detectada ($candidate): $b bytes (~$t tokens)$volatileWarn"
   }
 }
 Write-Host "3. Regla global (rules/AGENTS.md):        $globalRuleBytes bytes (~$globalRuleTokens tokens/turno)"
 
-# 3. Descripciones YAML siempre activas (soporta inline, '...', "...", >- y |)
+# 3. Descripciones YAML siempre activas
 $totalDescChars = 0
 $verboseSkills = @()
-$skillDirs = Get-ChildItem (Join-Path $pluginRoot "skills")
+$skillDirs = Get-ChildItem (Join-Path $pluginRoot "skills") -Directory
 
 foreach ($d in $skillDirs) {
   $raw = [System.IO.File]::ReadAllText((Join-Path $d.FullName "SKILL.md"), [System.Text.Encoding]::UTF8)
